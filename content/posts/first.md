@@ -1,6 +1,5 @@
 +++
 date = '2026-11-23T22:14:50-06:00'
-draft = true
 title = 'Hugo testbed'
 tags = ['brainstorm']
 +++
