@@ -1,6 +1,6 @@
-baseURL = 'https://example.org/'
+baseURL = 'giacomo7z.github.io'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Giacomo Siciliani'
 theme = 'HugoTeX'
 
 [caches]
