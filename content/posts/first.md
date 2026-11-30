@@ -2,6 +2,7 @@
 date = '2026-11-23T22:14:50-06:00'
 title = 'Hugo testbed'
 tags = ['brainstorm']
+draft = true
 +++
 
 ## themes considered
