@@ -6,7 +6,7 @@ draft = false
 
 Social media gives me the illusion of being in a community of creatives while stifling my own creativity. Its relentless pacing and transient nature motivates me to make and share in a fashion that robs me of the experience of sinking into a project. When making things is attached to the act of sharing them on socials, the sharing becomes part of the creative process in a way that I find unhealthy.
 
-It is already hard enough to separate the process of creating and judging my work. Instagram playing back seat driver while persistently asking "are we there yet?" adds insult to injury. Instagram is going to stay at home for these next few road trips.
+It is already hard enough to separate the process of creating and judging my work. Instagram playing back seat driver while persistently asking "are we there yet?" This adds insult to injury. Instagram is going to stay at home for these next few road trips.
 
 I have been greatly influenced by Marshall McLuhan's "The Medium is the Message" which suggests that the medium through which we communicate has a greater effect on society than the communications themselves. Applied here, the act of creating for the medium of social platforms inherently changes the act of creating. No matter how cute the cat video or inspiring the monologue may be, the message is: fast, interesting, more, again. Imagine getting yourself into a creative way and then hearing those words as demands paired with the inferred risks of not fulfilling them; failure, irrelevance, worthlessness, and loneliness.
 
